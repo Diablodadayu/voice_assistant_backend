@@ -25,3 +25,10 @@ If you prefer to run the file directly, make sure your current working directory
 PYTHONPATH=. python app/main.py
 ```
 
+## Known Problem
+
+llama3.2:3b, model not stable
+playwright:
+operation on backend host's browser
+can not locate time
+didn't check time conflicted

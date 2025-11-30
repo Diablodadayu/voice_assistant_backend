@@ -24,7 +24,7 @@ async def create_google_calendar_event(title: str, date: str, time: str):
         return {"status": "error", "type": "parse_error", "message": str(e), "date": date, "time": time}
 
     async with async_playwright() as pw:
-        browser = await pw.chromium.launch(channel="chrome", headless=False)
+        browser = await pw.chromium.launch(channel="chrome", headless=True)
 
         context = await browser.new_context(storage_state=STORAGE_PATH)
         page = await context.new_page()
