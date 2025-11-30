@@ -24,7 +24,7 @@ def extract_entities(transcript: str):
                         "type": "object",
                         "properties": {
                             "title": {"type": "string", "description": "日历事件的标题"},
-                            "date": {"type": "string", "description": "事件的日期，请把‘明天’，‘下周五’等中文日期转换成标准的date string，如'2025-11-27'。"},
+                            "date": {"type": "string", "description": "事件的日期，请把’tomorrow‘，‘明天’，‘下周五’等日期转换成标准的date string，如'2025-11-27'，需要基于当前的时间来生成。"},
                             "time": {"type": "string", "description": "事件的时间，请把中文的‘10点’和‘下午三点半’转化成24小时格式的时间形式如'10:00'，'15:30'。"},
                             "location": {"type": "string", "description": "事件的地点"},
                         },

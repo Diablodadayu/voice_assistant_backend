@@ -1,5 +1,5 @@
 # -----------------------------
-# 2. Helpers: Convert audio → WAV PCM 16k mono
+# Helpers: Convert audio → WAV PCM 16k mono
 # -----------------------------
 import subprocess
 

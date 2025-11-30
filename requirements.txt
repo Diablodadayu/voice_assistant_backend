@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+vosk
+pydub
+soundfile
+numpy
+playwright
+cn2date
